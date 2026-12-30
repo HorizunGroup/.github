@@ -1,84 +1,49 @@
-<div align="center">
+# Horizun Group: AI agents, BIM and data for construction
 
-<a href="https://horizunhub.com">
-<img src="https://horizunhub.com/brand/og-image.png" alt="Horizun Group — BIM, data and AI for construction" width="640">
-</a>
+**Horizun Group** is a digital engineering firm for construction based in **Miami, USA**, operating since 2018. We build open-source Model Context Protocol (MCP) servers that let AI agents such as Claude, ChatGPT and Codex work inside Autodesk Revit, Navisworks, Civil 3D, Microsoft Project and Power BI, and we run them on building projects in the United States, the Caribbean and Latin America.
 
-# Horizun Group
+[![An AI agent auditing the sheets of the Horizun House in Autodesk Revit](https://raw.githubusercontent.com/HorizunGroup/horizun-revit-mcp/main/docs/course-thumbnail.jpg)](https://horizunhub.com/en/?utm_source=github&utm_medium=profile&utm_campaign=org)
 
-**BIM, data & AI for construction.** Operating since 2018 · 500+ professionals trained across 7 countries in LATAM and USA.
+**[Horizun Hub](https://horizunhub.com/en/?utm_source=github&utm_medium=profile&utm_campaign=org)** (tools and courses) · **[horizungroup.com](https://www.horizungroup.com/en/)** (services) · [YouTube](https://www.youtube.com/@HorizunHub)
 
-[![Horizun Hub](https://img.shields.io/badge/Horizun_Hub-horizunhub.com-0A66C2?style=for-the-badge)](https://horizunhub.com)
-[![PowerBIM Online](https://img.shields.io/badge/PowerBIM_Online-pbim.horizunhub.com-1F6FEB?style=for-the-badge)](https://pbim.horizunhub.com)
-[![HorizunHub](https://img.shields.io/badge/HorizunHub-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@HorizunHub)
+## Open-source MCP servers for AEC software
 
-</div>
+Each server is its own product, with its own installer and releases. They share three rules: typed tools that change the model, the drawing or the schedule and not only query it; every change is rehearsed, applied on confirmation and read back; and everything runs on your own computer.
 
----
-
-## 👋 Who we are
-
-We're an AEC team building the arsenal we use on our own jobsites: proprietary apps, Power BI dashboards wired straight into the model, AI-driven automation and applied training. No theory — everything comes out of real construction projects in Latin America.
-
-It all lives in [Horizun Hub](https://horizunhub.com): one plan, everything included.
-
-## 🧠 Expert leadership
-
-**[Pablo Alejandro Zúñiga Guevara](https://www.horizungroup.com/en/about/pablo-zuniga/)** is founder and CEO of [Horizun Group](https://www.horizungroup.com), a civil engineer, BIM Management specialist, and holds a master's degree in BIM for Civil Engineering and Infrastructure.
-
-He has over 10 years leading BIM, VDC, AI, PMO and digital transformation implementations across Latin America and United States. He teaches and develops BIM programs at Pontificia Universidad Javeriana, is an Autodesk Certified Instructor (Silver), Autodesk Certified Professional in Revit, Microsoft Certified Power BI Data Analyst, and a buildingSMART professional.
-
-His work bridges engineering, real-world construction and software development: Revit automation, model auditing, Power BI, 4D/5D planning, interoperability and applied AI for AEC projects.
-
-## 🧩 The ecosystem
-
-| Module | What it is |
-|---|---|
-| 🛠️ Apps | PowerBIM Exporter (Revit and Civil 3D), PowerBIM Online, BuildMotion, CopyToExcel and Family Browser |
-| 🎓 Academy | PowerBIM + AI course, recordings and guided learning paths |
-| 📊 Power BI | .pbit templates, dashboards and a custom 3D model visual embedded inside Power BI |
-| 📐 Resources | Quantification (Revit + Navisworks), 4D/5D examples, families and templates |
-| 🤖 AI & Automation | AI-driven workflows applied to modeling, auditing and jobsite data |
-| 🧑‍🏫 Expert sessions | Real, hands-on project support — not a forum, not a chatbot |
-
-## ⭐ Open source: the Horizun MCP suite
-
-AI assistants such as Claude, Codex and ChatGPT working directly inside the software AEC teams already use, through the [Model Context Protocol](https://modelcontextprotocol.io). Each MCP is its own product, with its own server, installer and releases, and they are built on the same principles:
-
-- **Write, not just read.** Typed tools that change the model, the drawing or the schedule, not only query it.
-- **Rehearse, confirm, verify.** Changes are planned first, applied on explicit confirmation and read back afterwards.
-- **Local first.** They run on your machine, against your own models, drawings and files.
-
-| Project | Software | What it does | Release |
+| MCP server | Software | What an AI agent does with it | Free edition (December 2026) |
 |---|---|---|---|
-| 🏗️ [Horizun Revit MCP](https://github.com/HorizunGroup/horizun-revit-mcp) | Autodesk Revit 2023–2027 | Typed BIM automation, families and model verification. Windows installer with the runtime included. | [![Release](https://img.shields.io/github/v/release/HorizunGroup/horizun-revit-mcp?label=)](https://github.com/HorizunGroup/horizun-revit-mcp/releases/latest) |
-| 🛣️ [Horizun Civil 3D MCP](https://github.com/HorizunGroup/horizun-civil3d-mcp) | Autodesk Civil 3D | Surfaces, alignments, profiles, corridors, pipe networks and points, with dry-run, confirmed and re-verified writes. | [![Release](https://img.shields.io/github/v/release/HorizunGroup/horizun-civil3d-mcp?label=)](https://github.com/HorizunGroup/horizun-civil3d-mcp/releases/latest) |
-| 🧩 [NavisCoord MCP](https://github.com/HorizunGroup/naviscoord-mcp) | Autodesk Navisworks Manage 2024–2026 | Clash detection, root-cause analysis, coordination plans and verified model workflows. | [![Release](https://img.shields.io/github/v/release/HorizunGroup/naviscoord-mcp?label=)](https://github.com/HorizunGroup/naviscoord-mcp/releases/latest) |
-| 📅 [Horizun MS Project MCP](https://github.com/HorizunGroup/horizun-msproject-mcp) | Microsoft Project files | Critical-path engine, DCMA 14-point assessment, verified writes and a BIM 4D bridge. No Project install required. | [![Release](https://img.shields.io/github/v/release/HorizunGroup/horizun-msproject-mcp?label=)](https://github.com/HorizunGroup/horizun-msproject-mcp/releases/latest) |
-| 📊 [Horizun PBI MCP](https://github.com/HorizunGroup/horizun-pbi-mcp) | Power BI Desktop | Build, audit and repair Desktop models and PBIP reports with DAX, TOM, TMDL and PBIR. | [![Release](https://img.shields.io/github/v/release/HorizunGroup/horizun-pbi-mcp?label=)](https://github.com/HorizunGroup/horizun-pbi-mcp/releases/latest) |
+| [Horizun Revit MCP](https://github.com/HorizunGroup/horizun-revit-mcp) | Autodesk Revit 2023–2027 | Models, documents and audits a Revit project | 6.0.0, Apache-2.0, 110 tools |
+| [NavisCoord](https://github.com/HorizunGroup/naviscoord-mcp) | Autodesk Navisworks Manage 2024–2026 | Turns clashes into prioritized issues, root causes and a work plan | 1.1.2, MIT, 53 tools |
+| [Horizun Civil 3D MCP](https://github.com/HorizunGroup/horizun-civil3d-mcp) | Autodesk Civil 3D 2024–2026 | Surfaces, alignments, profiles, corridors, pipe networks and sheets | 0.9.7, Apache-2.0, 28 tools |
+| [Horizun MS Project MCP](https://github.com/HorizunGroup/horizun-msproject-mcp) | Microsoft Project, Primavera files | Critical path, DCMA 14-point check, earned value, verified schedule edits | 1.6.4, MIT, 27 tools |
+| [Horizun PBI MCP](https://github.com/HorizunGroup/horizun-pbi-mcp) | Power BI Desktop and `.pbip` | Builds, audits and repairs models and report pages | 2.2.1, Apache-2.0, 140 tools |
 
-Together they cover the project lifecycle: design and infrastructure (Revit, Civil 3D), coordination (Navisworks), planning (Project) and reporting (Power BI).
+The servers pass work to one another through files the agent carries: clashes between Navisworks and Revit, terrain from Civil 3D to Revit, schedules for 4D and model data for Power BI. Which connections are tested live: [Horizun ecosystem](https://horizunhub.com/en/ecosystem/?utm_source=github&utm_medium=profile&utm_campaign=org).
 
-### Resources
+## Pro editions and Horizun Hub
 
-- [awesome-bim-latam](https://github.com/HorizunGroup/awesome-bim-latam): a curated list of open source BIM tools, APIs and resources, every entry proven on a real construction project.
+Every server also has a Pro edition, installed and updated together with [Horizun Suite](https://horizunhub.com/en/apps/horizun-suite/?utm_source=github&utm_medium=profile&utm_campaign=org) and included in one [annual plan](https://horizunhub.com/en/pricing/?utm_source=github&utm_medium=profile&utm_campaign=org). [Horizun Revit MCP Pro](https://horizunhub.com/en/apps/horizun-revit-mcp-pro/?utm_source=github&utm_medium=profile&utm_campaign=org) has 152 tools and 706 operations (December 2026).
 
-More open source projects on the way.
+Horizun Hub also holds the Academy (courses on directing AI agents in Revit, Power BI and MS Project), PowerBIM Exporter for Revit and Civil 3D, PowerBIM Online, the Power BI visuals BuildMotion and CopyToExcel, Horizun Connector for Autodesk Construction Cloud and BIM 360, and Horizun AR.
 
-## 🌎 Where we are
+## Who we are
 
-United States · Mexico · Chile · **Colombia (HQ)** · Argentina · Peru · Dominican Republic · Venezuela · Bahamas
+Horizun Group was founded in 2018 by [Pablo Alejandro Zúñiga Guevara](https://www.horizungroup.com/en/about/pablo-zuniga/) and Daniela Trujillo. Pablo is a civil engineer with a master's degree in BIM for Civil Engineering and Infrastructure; he teaches at master's level at Pontificia Universidad Javeriana Cali and writes these MCP servers. Horizun has trained more than 1,000 professionals in BIM, Power BI and AI applied to construction.
 
-## 📬 Let's talk
+## Questions people ask
 
-- 🌐 Web: [horizungroup.com](https://www.horizungroup.com) · [horizunhub.com](https://horizunhub.com)
-- ▶️ YouTube: [HorizunHub](https://www.youtube.com/@HorizunHub)
-- 👤 Founder: [Pablo Alejandro Zúñiga Guevara](https://www.horizungroup.com/en/about/pablo-zuniga/) · [LinkedIn](https://www.linkedin.com/in/pablo-alejandro-zuniga-guevara-6b4a49129/) · [GitHub](https://github.com/pablo-horizun)
+**What does Horizun Group do?** It builds AI agents and software for construction: MCP servers for Revit, Navisworks, Civil 3D, Microsoft Project and Power BI, the apps and courses of Horizun Hub, and services in which its BIM team runs those agents on a client's projects and a person reviews every result.
 
-> We don't build technology like a demo. We build the tools BIM teams need to deliver real projects.
+**Where is Horizun Group based?** In Miami, USA. It works with developers, builders and building-system manufacturers in the United States, the Caribbean and Latin America.
 
-<div align="center">
+**Are the Horizun MCP servers free?** Each one has a free, open-source edition on GitHub under Apache-2.0 or MIT. The Pro editions are paid and come in one annual plan at horizunhub.com.
 
-**Made with 🧱 and data by Horizun Group · LATAM**
+**Which AI assistants work with them?** Claude Desktop, Claude Code, Codex and ChatGPT, and other clients that speak the Model Context Protocol.
 
-</div>
+## Contact
+
+[horizunhub.com](https://horizunhub.com/en/?utm_source=github&utm_medium=profile&utm_campaign=org) · [horizungroup.com](https://www.horizungroup.com/en/) · [YouTube](https://www.youtube.com/@HorizunHub) · [Pablo Zúñiga on LinkedIn](https://www.linkedin.com/in/pablo-alejandro-zuniga-guevara-6b4a49129/)
+
+Also here: [awesome-bim-latam](https://github.com/HorizunGroup/awesome-bim-latam), a curated list of open-source BIM tools, APIs and resources.
+
+Autodesk, Revit, Navisworks and Civil 3D are trademarks of Autodesk, Inc.; Microsoft, Power BI and Microsoft Project are trademarks of the Microsoft group of companies. Horizun Group is not affiliated with or endorsed by them.
